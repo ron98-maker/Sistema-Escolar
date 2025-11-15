@@ -1,0 +1,3 @@
+interface IAvaliacao {
+    void avaliar();
+}
